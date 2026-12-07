@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 鍵・秘密情報は置かない(念のため)
+secrets/
